@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "AI agent for automation, coding and research, in a window of its own. Needs an Automatio account.",
     "homepage": "https://automatio.ai",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/automatio-co/automatio-desktop/releases/download/v1.0.0/Automatio-1.0.0-windows-x64-portable.zip",
-            "hash": "2669711a34089771f34932bb61328c2eba4ab2b197edbd6e33237740071c60af"
+            "url": "https://github.com/automatio-co/automatio-desktop/releases/download/v1.0.1/Automatio-1.0.1-windows-x64-portable.zip",
+            "hash": "b0bdc485f3083a11eeca4db9f35862f856dee46bd9bc8bf4edb027a872aa68ca"
         },
         "arm64": {
-            "url": "https://github.com/automatio-co/automatio-desktop/releases/download/v1.0.0/Automatio-1.0.0-windows-arm64-portable.zip",
-            "hash": "a418d22ce243c7ae09ff199c4aa84d8b571227a9bc2d38d0afadc063c3b887f0"
+            "url": "https://github.com/automatio-co/automatio-desktop/releases/download/v1.0.1/Automatio-1.0.1-windows-arm64-portable.zip",
+            "hash": "d81d62cb80b3ca1212e5d54f095d86dd8719520a22b574231d5c5589575af796"
         }
     },
     "shortcuts": [
